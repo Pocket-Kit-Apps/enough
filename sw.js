@@ -1,4 +1,4 @@
-const CACHE = 'enough-v1-1796601189828';
+const CACHE = 'enough-v2-vehicles';
 const SCOPE = '/enough/';
 const ASSETS = [
   '/enough/',
